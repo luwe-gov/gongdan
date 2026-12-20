@@ -1,0 +1,20 @@
+name: dind-nginx-test
+
+services:
+  dind:
+    image: docker:29.4.3-dind
+    privileged: true
+    command: ["dockerd", "--host=unix:///var/run/docker.sock"]
+    healthcheck:
+      test: ["CMD", "docker", "--host=unix:///var/run/docker.sock", "info"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./site:/site:ro
+      - docker-data:/var/lib/docker
+
+volumes:
+  docker-data:

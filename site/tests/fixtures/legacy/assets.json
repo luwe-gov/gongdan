@@ -1,0 +1,32 @@
+[
+  {
+    "legacy_code": "LEGACY-SH-101",
+    "store_no": "SH-001",
+    "name": "旧收银终端",
+    "model": "POS-X1",
+    "brand": "样例设备",
+    "status": "使用中",
+    "sn": "LEGACY-SN-101",
+    "enabled_on": "2026-01-02"
+  },
+  {
+    "legacy_code": "LEGACY-SH-102",
+    "customer_group": "上海门店组",
+    "zone": "A",
+    "name": "旧库存终端",
+    "model": "POS-X1",
+    "brand": "样例设备",
+    "status": "在库",
+    "sn": "LEGACY-SN-102",
+    "warehouse": "上海 A 区仓库"
+  },
+  {
+    "legacy_code": "LEGACY-SH-103",
+    "store_no": "SH-001",
+    "name": "旧待核对终端",
+    "model": "POS-X1",
+    "brand": "样例设备",
+    "status": "借用未核对",
+    "sn": "LEGACY-SN-103"
+  }
+]

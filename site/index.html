@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nginx DinD Test</title>
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background: #eef4f2;
+        color: #152e29;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+
+      main {
+        width: min(32rem, calc(100% - 3rem));
+        box-sizing: border-box;
+        padding: clamp(1.5rem, 6vw, 3rem);
+        border: 1px solid #b9cdc6;
+        border-radius: 1rem;
+        background: #fff;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.75rem, 5vw, 2.5rem);
+        line-height: 1.15;
+      }
+
+      p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Nginx is running inside DinD</h1>
+      <p>Your browser reached Nginx through the Docker Desktop port published on your Mac.</p>
+    </main>
+  </body>
+</html>

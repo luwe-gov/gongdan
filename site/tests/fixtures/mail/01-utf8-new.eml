@@ -1,0 +1,24 @@
+From: sh-001@sample.test
+To: desk@sample.test
+Message-ID: <synthetic-new@sample.test>
+Subject: SH-001 =?utf-8?b?5pS26ZO2572R57uc5pWF6Zqc?= DF-820001
+Date: Thu, 15 Jan 2026 10:00:00 +0800
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5354028689234979712=="
+
+--===============5354028689234979712==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+=E4=B8=8A=E6=B5=B7=E9=97=A8=E5=BA=97=E7=9A=84=E6=94=B6=E9=93=B6=E7=BB=88=E7=
+=AB=AF=E6=97=A0=E6=B3=95=E8=BF=9E=E6=8E=A5=E7=BD=91=E7=BB=9C=E3=80=82
+
+--===============5354028689234979712==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="sample-pos-log.txt"
+MIME-Version: 1.0
+
+RmljdGlvbmFsIFBPUyBsb2cKRGV2aWNlIG9mZmxpbmUK
+
+--===============5354028689234979712==--

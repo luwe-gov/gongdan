@@ -1,0 +1,2 @@
+legacy_key,asset_legacy_code,type,occurred_at,returned_at,result,vendor,note
+LEGACY-REPAIR-001,LEGACY-SH-101,repair,2026-01-15T10:20:00+08:00,2026-01-15T11:30:00+08:00,fixed,样例维修商,旧资产维修记录
