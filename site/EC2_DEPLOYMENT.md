@@ -1,5 +1,7 @@
 # Deploy the IT service desk on Amazon EC2
 
+For the Chinese version, see [EC2_DEPLOYMENT.zh-CN.md](EC2_DEPLOYMENT.zh-CN.md).
+
 This runbook deploys the application with Docker Compose on a regular Amazon EC2 Linux instance. It follows the server deployment in [DEPLOYMENT.md](DEPLOYMENT.md) and adds AWS-specific setup, networking, TLS, persistence, and operations notes.
 
 The deployment uses:
